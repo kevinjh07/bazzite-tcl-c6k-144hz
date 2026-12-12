@@ -1,6 +1,6 @@
 # Bazzite numa TV TCL C6K: 4K 144 Hz com VRR
 
-Scripts e configurações do post [Bazzite numa TV TCL C6K: de 120 Hz sem VRR a 4K 144 Hz com VRR](https://www.tabnews.com.br/kevinjh07), no TabNews. O post explica o diagnóstico e o porquê de cada passo; aqui ficam só os arquivos.
+Scripts e configurações do post [Bazzite numa TV TCL C6K: de 120 Hz sem VRR a 4K 144 Hz com VRR](https://www.tabnews.com.br/kevinjh07/bazzite-numa-tv-tcl-c6k-de-120-hz-sem-vrr-a-4k-144-hz-com-vrr-com-um-parametro-de-kernel-que-vinha-desligado), no TabNews. O post explica o diagnóstico e o porquê de cada passo; aqui ficam só os arquivos.
 
 Testado no Bazzite 45.20261207 (imagem `deck`), kernel 7.3.6-ogc4.1, KDE Plasma 6.8.4, Mesa 26.3.1, com uma Radeon RX 9060 XT.
 
